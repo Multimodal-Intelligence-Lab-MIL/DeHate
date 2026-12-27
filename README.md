@@ -211,7 +211,7 @@ Below we report the performance of several unimodal and multimodal baselines eva
 
 If you would like to access the DeHate dataset, please complete the following application form:
 
-[DeHate Dataset Application Form]([https://forms.gle/zzys7scTbEyWYyXVA])
+[DeHate Dataset Application Form](https://forms.gle/zzys7scTbEyWYyXVA)
 
 Once your application has been reviewed and accepted, we will send you a download link for the dataset.
 
