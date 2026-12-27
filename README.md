@@ -211,11 +211,11 @@ Below we report the performance of several unimodal and multimodal baselines eva
 
 If you would like to access the DeHate dataset, please complete the following application form:
 
-[DeHate Dataset Application Form](https://forms.office.com/e/hCrAZ4vs2w)
+[DeHate Dataset Application Form]([(https://forms.gle/zzys7scTbEyWYyXVA)])
 
 Once your application has been reviewed and accepted, we will send you a download link for the dataset.
 
-If you have any questions, please contact [yuchen.zhang@essex.ac.uk](mailto:yuchen.zhang@essex.ac.uk).
+If you have any questions, please contact [yuchen.zhang@sheffield.ac.uk](mailto:yuchen.zhang@sheffield.ac.uk).
 
 
 
